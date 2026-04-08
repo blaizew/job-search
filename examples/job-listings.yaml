@@ -1,0 +1,46 @@
+title: "Senior PM Roles — Fintech"
+
+# Natural-language description of who you are and what you're looking for.
+# Agents use this to exercise judgment — no rigid keyword matching.
+# Describe your background, target seniority, comp expectations, and give
+# example titles as guidance. The more specific you are, the better the results.
+profile: |
+  Senior product manager with 8 years of experience in B2B SaaS and fintech.
+  Built payment processing platforms and led teams of 5-10 engineers.
+  Looking for Staff PM, GPM, Director of Product, or VP Product roles.
+  Target level: L6-8 in big-tech terms (Staff/Principal/Director/VP).
+  Minimum compensation: $200K+ base salary.
+  Open to remote or hybrid in SF Bay Area or NYC.
+
+  Examples of roles that would be relevant:
+  - Group Product Manager, Payments
+  - Director, Product Management — Platform
+  - Staff Product Manager, Risk & Compliance
+  - VP of Product
+  - Head of Product, Growth
+
+  Use your judgment. If a role looks like it could be a fit for someone
+  at this level with this background, include it — even if the title
+  doesn't match these examples exactly. Err on the side of inclusion.
+  Near-misses are valuable too (flag them as such).
+
+# List every company you want to track.
+# careers_url should be the company's own careers/jobs page — NOT a
+# third-party job board. The agent will navigate from here.
+companies:
+  - name: Stripe
+    careers_url: https://stripe.com/jobs
+  - name: Square (Block)
+    careers_url: https://block.xyz/careers/jobs
+  - name: Plaid
+    careers_url: https://plaid.com/careers
+  - name: Brex
+    careers_url: https://brex.com/careers
+  - name: Ramp
+    careers_url: https://ramp.com/careers
+  - name: Marqeta
+    careers_url: https://www.marqeta.com/company/careers
+  - name: Toast
+    careers_url: https://careers.toasttab.com
+  - name: Affirm
+    careers_url: https://www.affirm.com/careers
